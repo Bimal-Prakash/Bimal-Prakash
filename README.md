@@ -37,6 +37,10 @@
       </p>
       <ul>
         <li><b>Full Stack Developer at Shiktra Technologies</b> (Aug 2026 to Present): Building campus placement platform features in TypeScript, Next.js, and MongoDB, including a reusable email template editor with scheduled sending, offer workflows, and three hiring reports with automated tests, plus Python pipelines for jobs, coding questions, and courses stored in PostgreSQL.</li>
+        <li><b>Previously:</b> AI Intern at <b>Shiktra Technologies</b> (built a five-language DSA Analyzer and automated job aggregation pipelines) and Android Developer Intern at <b>MindMatrix.io</b> (built SmartTODO, a                 collaborative task app in Kotlin and Supabase with deep-link invites and automated reminders).</li>
+                  <li><b>Selected Builds:</b> <a href="https://github.com/Bimal-Prakash/RagObot"><b>RagObot</b></a> (Python, FastAPI, Ollama, SQLite, ChromaDB, Nomic Embeddings, OpenCV, PyAutoGUI, Obsidian) and                               <b>Nyrosphere</b> (the AI voice and command system for a physical BB-8 style SLAM robot).</li>
+                  <li><b>Currently Building:</b> Local-first voice agents, RAG evaluation pipelines, agentic desktop workflows, and Dynamic Island inspired UI experiments.</li>
+                  <li><b>Ask me about:</b> Applied AI, LLM agent testing, Voice AI (Whisper, Vosk, Piper, LiveKit), LangGraph, Ollama, Next.js, and Kotlin/Android.</li>
         <li><b>Ask me about:</b> Applied AI, LLM agent testing, Voice AI (Whisper, Vosk, Piper, LiveKit), LangGraph, Ollama, Next.js, and Kotlin/Android.</li>
       </ul>
     </td>
