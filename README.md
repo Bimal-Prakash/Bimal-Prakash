@@ -37,9 +37,7 @@
       </p>
       <ul>
         <li><b>Full Stack Developer at Shiktra Technologies</b> (Aug 2026 to Present): Building campus placement platform features in TypeScript, Next.js, and MongoDB, including a reusable email template editor with scheduled sending, offer workflows, and three hiring reports with automated tests, plus Python pipelines for jobs, coding questions, and courses stored in PostgreSQL.</li>
-        <li><b>AI Intern at Shiktra Technologies</b> (Jan 2026 to Aug 2026): Built a multi-language code analyzer supporting C, C++, Java, JavaScript, and Python with LLM feedback on time and space complexity.</li>
-        <li><b>Android Developer Intern at MindMatrix.io</b> (Feb 2026 to May 2026): Built SmartTODO, a shared Kotlin task app powered by Supabase with real-time sync, invite links, and daily reminders.</li>
-        <li><b>Currently building:</b> Local-first voice agents, RAG evaluation pipelines, agentic desktop workflows, and Dynamic Island inspired experiments.</li>
+        <li>
         <li><b>Ask me about:</b> Applied AI, LLM agent testing, Voice AI (Whisper, Vosk, Piper, LiveKit), LangGraph, Ollama, Next.js, and Kotlin/Android.</li>
         <li><b>Languages:</b> English, Tamil, Malayalam, Hindi, and Kannada.</li>
       </ul>
