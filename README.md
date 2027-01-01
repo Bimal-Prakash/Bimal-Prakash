@@ -28,7 +28,7 @@
 
 <table>
   <tr>
-    <td width="70%" valign="top">
+    <td width="60%" valign="top">
       <h3>Hey there, I'm Bimal <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" alt="Waving hand" /></h3>
       <p>
         I'm <b>Bimal P B (Bimal Prakash)</b>, a B.E. graduate in <b>Artificial Intelligence &amp; Data Science</b>
@@ -44,8 +44,8 @@
         <li><b>Languages:</b> English, Tamil, Malayalam, Hindi, and Kannada.</li>
       </ul>
     </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="https://media1.tenor.com/m/J7vXFcYfvs4AAAAC/baki-typing-fast.gif" width="230" alt="Baki typing fast" />
+    <td width="40%" align="center" valign="middle">
+      <img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia1.tenor.com%2Fm%2FJ7vXFcYfvs4AAAAC%2Fbaki-typing-fast.gif&trim=20&n=-1&output=gif" width="100%" alt="Baki typing fast" />
     </td>
   </tr>
 </table>
