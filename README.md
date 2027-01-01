@@ -143,7 +143,7 @@
 
 <br/><br/>
 
-<sub>Minimal by design · Always building · <a href="https://bimalprakash.vercel.app/">bimalprakash.vercel.app</a></sub>
+<sub>With great power comes the absolute certainty that you'll turn into a right person · <a href="https://bimalprakash.vercel.app/">bimalprakash.vercel.app</a></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:27272a,50:18181b,100:09090b&height=100&section=footer" width="100%" alt="Footer Wave" />
 
