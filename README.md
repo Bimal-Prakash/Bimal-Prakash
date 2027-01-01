@@ -1,19 +1,59 @@
-<h1 align="center">Hi 👋, I'm Bimal Prakash</h1>
-<h3 align="center">👋 Hi there! I’m Bimal Prakash, a passionate AI student with expertise in Applied AI. I love working on AI based systems and collaborating with others in the tech community.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bimal-prakash&label=Profile%20views&color=0e75b6&style=flat" alt="bimal-prakash" /> </p>
+<h1>Bimal Prakash</h1>
 
-- 🔭 I’m currently working on **JARVIS** a personal Agentic assistant
+<p><strong>Applied AI · Voice AI · Full Stack Engineer</strong></p>
 
-- 🌱 I’m currently creating fascinating personal projects 
+<p>Building local-first voice agents, applied AI tooling, and clean web &amp; mobile products.</p>
 
-- 📫 How to reach me **bimalpb123@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/bimal-p-b-b83065265" /></a>
+<p>
+  <a href="https://bimalprakash.vercel.app/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/bimalpb"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:bimalpb123@gmail.com"><strong>Email</strong></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<!-- Paste your existing profile views badge img tag here to preserve the ~665 count -->
 
+</div>
+
+---
+
+### About
+
+I'm **Bimal Prakash (Bimal P B)**, a B.E. graduate in **Artificial Intelligence & Data Science** (Srinivas Institute of Technology, 2022–2026) based in Mangaluru, India. I focus on turning AI models—especially open-source, on-device pipelines—into practical software people actually use.
+
+- **AI Intern · Shiktra Technologies** — Built a multi-language DSA Analyzer (C, C++, Java, JavaScript, Python) and automated job aggregation pipelines on the CodeBud platform.
+- **Android Developer Intern · MindMatrix.io** — Built collaborative cloud-synced Android features using Firebase Firestore, deep-link invitations, and automated reminders.
+- **Currently exploring** — Local-first voice assistants, agentic desktop workflows, and minimalist UI engineering.
+
+---
+
+### Selected Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**assistant (JARVIS)**](https://github.com/Bimal-Prakash/assistant) | Local-first voice-controlled desktop assistant combining speech-to-text, local LLM reasoning, and TTS. | `Python` `Ollama` `Faster-Whisper` `Piper TTS` |
+| [**Nyrosphere**](https://github.com/Bimal-Prakash/Nyrosphere) | AI voice and command system for a physical BB-8 style SLAM robot (college robotics project). | `Python` `Voice AI` |
+| [**prompt-tuning**](https://github.com/Bimal-Prakash/prompt-tuning) | Automated prompt-tuning platform generating synthetic JSONL datasets for Gemini fine-tuning. | `Python` `Streamlit` `Vertex AI` |
+| [**ITourister-Application**](https://github.com/Bimal-Prakash/ITourister-Application) | Travel companion web application focused on destination and route workflows. | `JavaScript` |
+| [**SmartTODO**](https://github.com/Bimal-Prakash/SmartTODO) | Collaborative Android task manager with Firebase Firestore sync, deep-link invites, and reminders. | `Kotlin` `Android` `Firebase` |
+| [**liquidisland**](https://github.com/Bimal-Prakash/liquidisland) | Dynamic Island-inspired desktop experiment ("why should iOS have all the fun"). | `Python` |
+| **Huda-Al Manasik** | Guided companion application built for Hajj pilgrims. | `Full Stack` |
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **AI & Voice** | `Python` `Ollama` `Faster-Whisper` `Vosk` `Piper TTS` `Vertex AI` `Gemini API` `OpenCV` |
+| **Frontend & Mobile** | `TypeScript` `JavaScript` `React` `Next.js` `Tailwind CSS` `HTML5` `Android` |
+| **Backend & Tooling** | `Node.js` `FastAPI` `Streamlit` `Firebase Firestore` `Git` |
+
+---
+
+<div align="center">
+  <sub>Minimal by design · Always building · <a href="https://bimalprakash.vercel.app/">bimalprakash.vercel.app</a></sub>
+</div>
