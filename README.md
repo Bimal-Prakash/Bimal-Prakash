@@ -117,13 +117,10 @@
 | [**assistant (Jarvis)**](https://github.com/Bimal-Prakash/assistant) | Voice-controlled Windows agent on a local LLM with registered tools, sensitive action confirmations, and PII redaction from logs and memory. | `Python` `FastAPI` `Ollama` `ChromaDB` `SQLite` |
 | **Ragobot** | Document Q&amp;A system querying two LLMs in parallel, verifying answers against uploaded files, declining when evidence is missing, and tested for hallucinations and prompt injection. | `Python` `LangGraph` `FastAPI` `ChromaDB` `React` |
 | **AI Video Interviewer** | Voice agent that interviews candidates (built with a teammate), with resilient transcript saving, late/follow-up answer matching, and prompt injection tests. | `TypeScript` `Next.js` `PostgreSQL` `LiveKit` |
-| [**prompt-tuning**](https://github.com/Bimal-Prakash/prompt-tuning) | Generates a training dataset from a chatbot description, starts a Gemini fine-tuning job on Vertex AI, and provides a chat screen for the tuned model. | `Python` `Streamlit` `Vertex AI` |
 | [**SmartTODO**](https://github.com/Bimal-Prakash/SmartTODO) | Shared Android task app with real-time sync, invite links, and daily reminders. | `Kotlin` `Android` `Supabase` |
 | **Huda Al-Manasik** | Mobile app for Hajj and Umrah pilgrims with an AI chatbot, offline translation, and camera text translation. | `React Native` `TypeScript` `Firebase` `Gemini` |
 | [**Nyrosphere**](https://github.com/Bimal-Prakash/Nyrosphere) | AI voice and command system for a physical BB-8 style SLAM robot (college robotics project). | `Python` `Voice AI` |
 | [**liquidisland**](https://github.com/Bimal-Prakash/liquidisland) | Dynamic Island inspired desktop experiment (*"why should iOS have all the fun"*). | `Python` |
-| [**ReconsileAI**](https://github.com/Bimal-Prakash/ReconsileAI) | Next.js UI prototype built during a 4-hour PromptWars challenge. | `TypeScript` `Next.js` |
-| [**ITourister-Application**](https://github.com/Bimal-Prakash/ITourister-Application) | Travel companion web application focused on destination and route workflows. | `JavaScript` |
 
 <hr />
 
